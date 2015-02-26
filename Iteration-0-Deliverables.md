@@ -51,7 +51,9 @@
 ### 1 star
 
 > As a student
+
 > So that I can look for specific terms are in the quiz,
+
 > I press ctrl-f and I won't be kicked out while taking the quiz.
 
 ## Ability to press windows/home/alt button
