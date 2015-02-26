@@ -1,7 +1,7 @@
 # Iteration 0 deliverables
 
 ## Students confused when logging in
-### 0 stars 
+### 1 star
 
 > As a student
 
