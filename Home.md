@@ -2,4 +2,4 @@ Welcome to the cs61as-quiz-system wiki!
 
 Here you can look at:
 
-* Iteration 0 deliverables!
+* [Iteration 0 deliverables](https://github.com/Mduchamp/cs61as-quiz-system/wiki/Iteration-0-Deliverables)
