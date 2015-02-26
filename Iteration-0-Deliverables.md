@@ -1,5 +1,8 @@
 # Iteration 0 deliverables
 
+#Client Entry Interview
+https://www.youtube.com/watch?v=ZImwwpVb2i0
+
 ## Students confused when logging in
 ### 1 star
 
